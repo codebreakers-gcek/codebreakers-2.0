@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://www.cbgcek.dev";
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.cbgcek.dev"
+).replace(/\/+$/, "");
 export const SITE_NAME = "CodeBreakers GCEK";
 export const SITE_SHORT_NAME = "CodeBreakers";
 export const SITE_DEFAULT_TITLE =
@@ -377,7 +379,15 @@ export function generateSEO({
       title,
       description,
       url,
-      images: [{ url: preview, width: 1200, height: 630, alt: title }],
+      images: [
+        {
+          url: preview,
+          width: 1200,
+          height: 630,
+          type: "image/png",
+          alt: title,
+        },
+      ],
       ...(type === "article"
         ? {
             publishedTime,

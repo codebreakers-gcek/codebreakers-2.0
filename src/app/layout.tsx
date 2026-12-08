@@ -70,7 +70,15 @@ export const metadata: Metadata = {
     title: SITE_DEFAULT_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
-    images: [{ url: ogImage(SITE_NAME), width: 1200, height: 630 }],
+    images: [
+      {
+        url: ogImage(SITE_NAME),
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: SITE_NAME,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -109,6 +117,8 @@ const jetBrainsMono = JetBrains_Mono({
 
 const THEME_INIT_SCRIPT = `(function(){try{var m=document.cookie.match(/(?:^|; )theme=(light|dark)/);var t=m?m[1]:localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();`;
 
+const cfWebAnalyticsToken = process.env.NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN;
+
 export default function RootLayout({
   children,
 }: {
@@ -126,6 +136,13 @@ export default function RootLayout({
       </head>
       <body>
         <Providers>{children}</Providers>
+        {cfWebAnalyticsToken ? (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: cfWebAnalyticsToken })}
+          />
+        ) : null}
       </body>
     </html>
   );
