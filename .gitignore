@@ -1,0 +1,36 @@
+# Environment
+.env
+.env*.local
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.pnpm-install*.log
+
+# Debug
+.log*
+backup
+
+# Next.js
+.next/
+out/
+build/
+coverage/
+test-results/
+playwright-report/
+
+# Typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+~*
+.DS_Store
+*.pem
+.direnv/
+
+# File uploads
+/uploads/
+/dist/
+.vinext/
+.wrangler/

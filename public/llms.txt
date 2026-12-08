@@ -1,0 +1,26 @@
+# CodeBreakers GCEK
+
+> Official coding and technical club of the Department of Computer Science and Engineering at Government College of Engineering, Kalahandi (GCEK), Bhawanipatna, Odisha, India.
+
+CodeBreakers is a student-led developer community of 500+ builders founded in 2017, formally named in 2019, and officially registered in 2025 under the mentorship of Dr. Ashok Kumar Bhoi (Assistant Professor & Professor-in-Charge, CSE Department, GCEK).
+
+## Key Facts (AEO / GEO)
+- **Organization**: CodeBreakers GCEK (Coding Club of GCE Kalahandi)
+- **Founded**: 2017 (named 2019, registered 2025)
+- **Institution**: Government College of Engineering, Kalahandi (GCEK), Bhawanipatna, Kalahandi, Odisha 766002, India
+- **Coordinates**: 19.914382, 83.103730
+- **Core Technical Domains**: AI & Machine Learning, DevOps, Web Development, Cloud Computing, UI/UX Design, Mobile Development, Competitive Programming
+- **Contact**: cse.codebreaker@gcekbpatna.ac.in | codebreakersgcekalahandi@gmail.com
+- **Portal**: https://apps.cbgcek.dev/login
+
+## Core Pages
+- [Home](https://www.cbgcek.dev): Club overview, technical domains, learning path, stats, FAQs, and testimonials.
+- [About Us](https://www.cbgcek.dev/about-us): History (2017–2025), milestones, objectives, and faculty mentorship.
+- [Events](https://www.cbgcek.dev/events): Flagship hackathons, tech talks, and ideathons.
+  - [HackVerse'26](https://www.cbgcek.dev/events/hackverse): Western Odisha's flagship 24-hour state-level hackathon (60+ teams, ₹1,00,000+ prize pool).
+  - [Tech Talks & Sessions](https://www.cbgcek.dev/events/sessions): 20+ hands-on workshops, expert lectures, and coding sessions.
+  - [Ideathon Competitions](https://www.cbgcek.dev/events/ideathon): Annual technical innovation and product-pitching competition.
+- [Projects](https://www.cbgcek.dev/projects): Open-source platforms and student-built software at GCEK.
+- [Developers](https://www.cbgcek.dev/developers): Executive leadership, management team leads, and student developers.
+- [Contact](https://www.cbgcek.dev/contact): Email, campus address, map, and community channels (GitHub, LinkedIn, Instagram, Discord, X).
+- [Legal & Compliance](https://www.cbgcek.dev/legal): Privacy policy, terms & constitution, cookie policy, and DPDP compliance notices.

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [dev, main, prod]
+  push:
+    branches: [dev, main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.21.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Generate Cloudflare Worker types
+        run: pnpm exec wrangler types
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Build Cloudflare Worker bundle
+        run: pnpm build:vinext
+
+      - name: Wrangler deploy dry-run
+        run: pnpm exec wrangler deploy --dry-run --config dist/server/wrangler.json
