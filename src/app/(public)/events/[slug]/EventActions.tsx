@@ -4,9 +4,9 @@ import { useState } from "react";
 import { ArrowUpRight, Check, Share2 } from "lucide-react";
 
 const BASE_ACTION =
-  "flex cursor-pointer items-center justify-center gap-[9px] p-[15px] font-inherit text-[14.5px] focus-visible:outline-1 focus-visible:outline-primary focus-visible:outline-offset-2";
-const PRIMARY_ACTION = `${BASE_ACTION} border-0 bg-primary font-bold text-btn-primary-ink hover:bg-primary-hover disabled:cursor-not-allowed disabled:bg-primary disabled:opacity-48`;
-const SECONDARY_ACTION = `${BASE_ACTION} border border-border-input bg-transparent font-semibold text-fg-strong hover:border-fg-strong`;
+  "flex cursor-pointer items-center justify-center gap-[9px] px-5 py-[14px] font-inherit text-[13.5px] tracking-[0.01em] transition-[background-color,border-color,color,filter] duration-200 focus-visible:outline-1 focus-visible:outline-primary focus-visible:outline-offset-2";
+const PRIMARY_ACTION = `${BASE_ACTION} border border-[var(--accent,var(--primary))] bg-[var(--accent,var(--primary))] font-bold text-btn-primary-ink hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-48`;
+const SECONDARY_ACTION = `${BASE_ACTION} border border-border-input bg-transparent font-semibold text-fg-strong hover:border-[var(--accent,var(--primary))] hover:text-[var(--accent,var(--primary))]`;
 
 type Props = {
   slug: string;

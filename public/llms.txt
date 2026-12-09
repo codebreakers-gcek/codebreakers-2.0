@@ -16,10 +16,10 @@ CodeBreakers is a student-led developer community of 500+ builders founded in 20
 ## Core Pages
 - [Home](https://www.cbgcek.dev): Club overview, technical domains, learning path, stats, FAQs, and testimonials.
 - [About Us](https://www.cbgcek.dev/about-us): History (2017–2025), milestones, objectives, and faculty mentorship.
-- [Events](https://www.cbgcek.dev/events): Flagship hackathons, tech talks, and ideathons.
-  - [HackVerse'26](https://www.cbgcek.dev/events/hackverse): Western Odisha's flagship 24-hour state-level hackathon (60+ teams, ₹1,00,000+ prize pool).
+- [Events](https://www.cbgcek.dev/events): Flagship hackathons, tech talks, and INNOVATE-X.
+  - [HackVerse'26](https://www.cbgcek.dev/events/hackverse): Western Odisha's flagship 24-hour state-level hackathon (60+ teams, ₹35,000+ prize pool).
   - [Tech Talks & Sessions](https://www.cbgcek.dev/events/sessions): 20+ hands-on workshops, expert lectures, and coding sessions.
-  - [Ideathon Competitions](https://www.cbgcek.dev/events/ideathon): Annual technical innovation and product-pitching competition.
+  - [INNOVATE-X](https://www.cbgcek.dev/events/ideathon): Annual technical innovation and product-pitching competition.
 - [Projects](https://www.cbgcek.dev/projects): Open-source platforms and student-built software at GCEK.
 - [Developers](https://www.cbgcek.dev/developers): Executive leadership, management team leads, and student developers.
 - [Contact](https://www.cbgcek.dev/contact): Email, campus address, map, and community channels (GitHub, LinkedIn, Instagram, Discord, X).

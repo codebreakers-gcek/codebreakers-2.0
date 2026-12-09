@@ -29,7 +29,7 @@ const CLUB_LINKS = [
 const PROGRAM_LINKS = [
   { href: "/events", label: "All Events" },
   { href: "/events/hackverse", label: "HackVerse'26" },
-  { href: "/events/ideathon", label: "Ideathons" },
+  { href: "/events/ideathon", label: "INNOVATE-X" },
   { href: "/events/sessions", label: "Tech Sessions" },
 ];
 

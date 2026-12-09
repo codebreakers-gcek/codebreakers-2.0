@@ -83,9 +83,6 @@ export default function DevelopersDirectoryPage() {
         lead="Meet the team leads and student developers shaping CodeBreakers at GCE Kalahandi."
       />
 
-      <div className={TEAM_FILTER_BAR_CLS}>
-        <FilterChips options={SECTION_LINKS} label="Directory sections" />
-      </div>
 
       <MemberRoster
         groups={[

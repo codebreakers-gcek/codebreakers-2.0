@@ -73,7 +73,7 @@ export const codebreakersEvents: CodeBreakersEvent[] = [
     badge: "COMPLETED",
     accent: "var(--brand-red)",
     heroImage:
-      "https://res.cloudinary.com/dhyxx8qjf/image/upload/v1796503406/CodeBreakers_Presents_fdlyse.jpg",
+      "https://res.cloudinary.com/dhyxx8qjf/image/upload/v1796803719/Untitled_Design_2_xoae7s.png",
     shortDescription:
       "Western Odisha's premier 24-hour hackathon bringing together passionate developers to build real-world software applications, AI models, and groundbreaking tech prototypes.",
     description: [
@@ -85,13 +85,13 @@ export const codebreakersEvents: CodeBreakersEvent[] = [
     statsSummary: "24-Hour Hackathon",
     highlights: [
       "24-Hour Sprint",
-      "₹1,00,000+ Prize Pool",
+      "₹35,000+ Prize Pool",
       "Industry Mentorship & Swags",
     ],
     stats: [
       { label: "Duration", value: "24", unit: "HRS" },
       { label: "Teams", value: "60+", unit: "TEAMS" },
-      { label: "Prizes", value: "100K+", unit: "POOL" },
+      { label: "Prizes", value: "35K+", unit: "POOL" },
     ],
     overview: [
       {
@@ -258,16 +258,16 @@ export const codebreakersEvents: CodeBreakersEvent[] = [
   },
   {
     slug: "ideathon",
-    title: "Ideathon Competitions",
+    title: "INNOVATE-X",
     subtitle: "Innovation & Product Pitching",
     category: "Innovation",
     accent: "var(--brand-ember)",
     heroImage:
-      "https://res.cloudinary.com/dhyxx8qjf/image/upload/v1764750684/ideation-23_dcdgog.jpg",
+      "https://res.cloudinary.com/dhyxx8qjf/image/upload/v1796804624/codebreakers_1280_800_jax0ef.png",
     shortDescription:
       "Technical innovation competitions where teams pitch creative solutions, present product prototypes, and showcase technical architectures to expert panels.",
     description: [
-      "Transform your innovative ideas into reality at our premier ideathon event. Pitch your groundbreaking concepts, receive expert feedback, and compete for recognition and prizes. Whether you're a visionary entrepreneur or a creative problem solver, Ideathon provides the perfect platform to showcase your ideas.",
+      "Transform your innovative ideas into reality at our premier ideathon event. Pitch your groundbreaking concepts, receive expert feedback, and compete for recognition and prizes. Whether you're a visionary entrepreneur or a creative problem solver, INNOVATE-X provides the perfect platform to showcase your ideas.",
     ],
     tagline: "The best ideas deserve to be heard and rewarded!",
     statsSummary: "Annual Tech Pitch",
@@ -326,7 +326,7 @@ export const codebreakersEvents: CodeBreakersEvent[] = [
     galleryImages: IdeationImageLinks,
     ctaHeading: "Ready to innovate?",
     ctaDescription:
-      "Secure your spot in Ideathon and turn your ideas into reality. Registration opens soon!",
+      "Secure your spot in INNOVATE-X and turn your ideas into reality. Registration opens soon!",
     statusLabel: "INSPRANO TechFest Edition",
     primaryAction: {
       label: "Register on Member Portal",

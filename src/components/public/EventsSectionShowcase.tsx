@@ -45,13 +45,13 @@ export default function EventsSectionShowcase({
                   className="pointer-events-none absolute top-0 right-0 left-0 z-10 h-[2px] origin-left scale-x-0 bg-[var(--accent)] transition-transform duration-300 ease-out group-hover:scale-x-100"
                 />
 
-                {/* Uniform 16:10 thumbnail frame across all 3 cards */}
-                <div className="relative aspect-[16/10] w-full flex-none overflow-hidden border-b border-border bg-surface-secondary">
+                {/* Uniform 3:2 (1200x800) thumbnail frame across all 3 cards */}
+                <div className="relative aspect-[3/2] w-full flex-none overflow-hidden border-b border-border bg-surface-secondary">
                   <CompatibleImage
                     src={event.heroImage}
                     alt={event.title}
-                    width={800}
-                    height={500}
+                    width={1200}
+                    height={800}
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="size-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
@@ -62,11 +62,6 @@ export default function EventsSectionShowcase({
                   <span className="absolute top-3 left-3 border border-white/20 bg-black/55 px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] text-white uppercase backdrop-blur-sm">
                     0{idx + 1}
                   </span>
-                  {event.badge && (
-                    <span className="absolute top-3 right-3 border border-white/20 bg-black/55 px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] text-white/90 uppercase backdrop-blur-sm">
-                      {event.badge}
-                    </span>
-                  )}
                 </div>
 
                 {/* Uniform editorial copy body */}
