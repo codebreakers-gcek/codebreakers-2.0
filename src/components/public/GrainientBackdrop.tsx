@@ -24,7 +24,10 @@ export default function GrainientBackdrop({
   const isLight = mounted && theme === "light";
 
   return (
-    <div className={className} aria-hidden="true">
+    <div
+      className={`${className} [background:radial-gradient(ellipse_85%_55%_at_50%_0%,rgba(29,78,216,0.22)_0%,rgba(14,165,233,0.08)_45%,transparent_75%)] light:[background:radial-gradient(ellipse_85%_55%_at_50%_0%,rgba(56,189,248,0.2)_0%,rgba(29,78,216,0.06)_45%,transparent_75%)]`}
+      aria-hidden="true"
+    >
       <Grainient
         colors={isLight ? LIGHT_COLORS : DARK_COLORS}
         type="linear"

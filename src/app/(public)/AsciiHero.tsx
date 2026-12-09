@@ -56,7 +56,10 @@ export default function AsciiHero() {
       id="top"
       className="[--background:var(--prism-ground)] [--surface:var(--prism-surface)] [--border:var(--prism-line)] [--border-input:var(--prism-line-strong)] [--foreground-strong:var(--prism-ink)] [--foreground-secondary:var(--prism-ink-soft)] [--muted-lighter:var(--prism-ink-faint)] relative z-[2] flex min-h-[clamp(580px,82vh,840px)] items-center justify-center overflow-hidden border-b border-border bg-bg px-[clamp(1.25rem,4vw,40px)] py-[clamp(56px,7vw,96px)] max-[900px]:min-h-0 max-[900px]:pt-16 max-[900px]:pb-[60px] min-[1021px]:min-h-[clamp(640px,88vh,880px)] min-[1021px]:pt-[clamp(108px,10vw,136px)]"
     >
-      <div className="absolute inset-0 z-0" aria-hidden="true">
+      <div
+        className="absolute inset-0 z-0 [background:radial-gradient(ellipse_90%_65%_at_50%_72%,rgba(29,78,216,0.38)_0%,rgba(14,165,233,0.22)_38%,rgba(4,7,13,0.92)_78%)] light:[background:radial-gradient(ellipse_90%_65%_at_50%_72%,rgba(56,189,248,0.28)_0%,rgba(30,64,175,0.12)_42%,transparent_78%)]"
+        aria-hidden="true"
+      >
         <GradientASCII
           colors={isLight ? LIGHT_COLORS : DARK_COLORS}
           shape="horizon"

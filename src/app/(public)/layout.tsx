@@ -9,7 +9,7 @@ export default function PublicLayout({
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 max-[1020px]:pt-[60px]">{children}</main>
       <Footer />
     </div>
   );

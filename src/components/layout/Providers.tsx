@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ReactLenis, useLenis } from "lenis/react";
 
@@ -15,14 +15,11 @@ const LENIS_OPTIONS = {
   lerp: 0.09,
   smoothWheel: true,
   wheelMultiplier: 0.95,
-  touchMultiplier: 1.4,
-  syncTouch: false,
   autoRaf: true,
   anchors: { offset: -86 },
   allowNestedScroll: true,
   stopInertiaOnNavigate: true,
   respectReducedMotion: true,
-  autoToggle: true,
 };
 
 function LenisController() {
@@ -75,26 +72,71 @@ function LenisController() {
   return null;
 }
 
+function NativeScrollController() {
+  const pathname = usePathname();
+  const initialMount = useRef(true);
+
+  useEffect(() => {
+    if (initialMount.current) {
+      initialMount.current = false;
+      return;
+    }
+    const hash = window.location.hash;
+    if (hash) {
+      const target = document.getElementById(hash.slice(1));
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, [pathname]);
+
+  return null;
+}
+
 export default function Providers({
   children,
 }: {
   children: React.ReactNode;
 }) {
   const theme = useThemeStore((s) => s.theme);
+  const [useSmoothScroll, setUseSmoothScroll] = useState(false);
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
   }, [theme]);
 
+  useEffect(() => {
+    const isCoarsePointer =
+      window.matchMedia?.("(pointer: coarse)").matches ?? false;
+    const prefersReduced =
+      window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+    setUseSmoothScroll(!isCoarsePointer && !prefersReduced);
+  }, []);
+
+  const content = (
+    <ToastProvider>
+      <CommandConsoleProvider>
+        {children}
+        <ConsentBanner />
+      </CommandConsoleProvider>
+    </ToastProvider>
+  );
+
+  if (!useSmoothScroll) {
+    return (
+      <>
+        <NativeScrollController />
+        {content}
+      </>
+    );
+  }
+
   return (
     <ReactLenis root options={LENIS_OPTIONS}>
       <LenisController />
-      <ToastProvider>
-        <CommandConsoleProvider>
-          {children}
-          <ConsentBanner />
-        </CommandConsoleProvider>
-      </ToastProvider>
+      {content}
     </ReactLenis>
   );
 }

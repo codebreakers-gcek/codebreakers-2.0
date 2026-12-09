@@ -70,6 +70,15 @@ export default function Navbar() {
     setHamburgerOpen(false);
   }, [pathname]);
 
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1021px)");
+    const onChange = () => {
+      if (mq.matches) setHamburgerOpen(false);
+    };
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
   const closeAll = () => {
     setHamburgerOpen(false);
   };
@@ -94,8 +103,8 @@ export default function Navbar() {
       />
       <nav
         className={cn(
-          "sticky top-0 z-[var(--z-nav)] flex shrink-0 flex-col border-b border-border bg-[rgba(4,7,13,0.72)] backdrop-blur-[16px] backdrop-saturate-150 light:bg-[rgba(247,250,255,0.72)]",
-          "min-[1021px]:fixed min-[1021px]:top-[14px] min-[1021px]:right-0 min-[1021px]:left-0 min-[1021px]:mx-auto min-[1021px]:w-[min(1260px,calc(100%-32px))] min-[1021px]:rounded-[10px] min-[1021px]:border min-[1021px]:border-[rgba(148,184,235,0.18)] min-[1021px]:bg-[rgba(7,12,22,0.72)] min-[1021px]:shadow-[0_14px_40px_rgba(0,0,0,0.56)] min-[1021px]:backdrop-blur-[20px] min-[1021px]:backdrop-saturate-160 light:min-[1021px]:border-[rgba(15,23,42,0.12)] light:min-[1021px]:bg-[rgba(255,255,255,0.68)] light:min-[1021px]:shadow-[0_10px_32px_rgba(15,23,42,0.08)]",
+          "fixed inset-x-0 top-0 z-[var(--z-nav)] flex shrink-0 flex-col border-b border-border bg-[rgba(4,7,13,0.82)] backdrop-blur-[16px] backdrop-saturate-150 light:bg-[rgba(247,250,255,0.82)]",
+          "min-[1021px]:top-[14px] min-[1021px]:mx-auto min-[1021px]:w-[min(1260px,calc(100%-32px))] min-[1021px]:rounded-[10px] min-[1021px]:border min-[1021px]:border-[rgba(148,184,235,0.18)] min-[1021px]:bg-[rgba(7,12,22,0.72)] min-[1021px]:shadow-[0_14px_40px_rgba(0,0,0,0.56)] min-[1021px]:backdrop-blur-[20px] min-[1021px]:backdrop-saturate-160 light:min-[1021px]:border-[rgba(15,23,42,0.12)] light:min-[1021px]:bg-[rgba(255,255,255,0.68)] light:min-[1021px]:shadow-[0_10px_32px_rgba(15,23,42,0.08)]",
         )}
         ref={navbarRef}
         aria-label="Primary"
@@ -283,7 +292,7 @@ export default function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={reduceMotion ? undefined : { opacity: 0, y: -8 }}
                   transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                  className="hidden max-[1020px]:absolute max-[1020px]:top-full max-[1020px]:right-0 max-[1020px]:left-0 max-[1020px]:z-[var(--z-menu)] max-[1020px]:flex max-[1020px]:max-h-[calc(100vh-59px)] max-[1020px]:flex-col max-[1020px]:items-stretch max-[1020px]:gap-0 max-[1020px]:overflow-y-auto max-[1020px]:border-b max-[1020px]:border-border max-[1020px]:bg-surface max-[1020px]:pt-2 max-[1020px]:pb-1 max-[1020px]:shadow-[var(--modal-shadow)]"
+                  className="hidden max-[1020px]:absolute max-[1020px]:top-full max-[1020px]:right-0 max-[1020px]:left-0 max-[1020px]:z-[var(--z-menu)] max-[1020px]:flex max-[1020px]:max-h-[calc(100dvh-60px)] max-[1020px]:flex-col max-[1020px]:items-stretch max-[1020px]:gap-0 max-[1020px]:overflow-y-auto max-[1020px]:border-b max-[1020px]:border-border max-[1020px]:bg-surface max-[1020px]:pt-2 max-[1020px]:pb-1 max-[1020px]:shadow-[var(--modal-shadow)]"
                 >
                   {showHomeLink && (
                     <Link
